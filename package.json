@@ -1,0 +1,14 @@
+{
+  "name": "fintech-neobank",
+  "version": "1.0.0",
+  "description": "RBI Compliant Banking Solution",
+  "main": "index.js",
+  "scripts": {
+    "dev": "flutter run",
+    "build": "flutter build"
+  },
+  "keywords": ["fintech", "banking", "neobank", "rbi", "flutter"],
+  "author": "Aditya Kumar",
+  "license": "ISC"
+}
+
