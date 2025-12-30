@@ -7,12 +7,17 @@ node_modules/
 .env
 .env.local
 .env.production
+backend/.env
 
 # Build outputs
 build/
 dist/
 *.log
 logs/
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
 
 # IDE
 .vscode/
@@ -41,4 +46,29 @@ coverage/
 *.pem
 *.key
 secrets/
+
+# Android
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/.idea/
+mobile/android/local.properties
+
+# iOS
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/Flutter/app.flx
+mobile/ios/Flutter/app.zip
+mobile/ios/Flutter/flutter_assets/
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/ServiceDefinitions.json
+mobile/ios/Runner/GeneratedPluginRegistrant.*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
 
